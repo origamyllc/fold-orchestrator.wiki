@@ -4,7 +4,7 @@ In order to grant access to an API to a user the following steps need to be take
 
 ###  1) Get access token by username and password 
 
-In order to use the APIs sign into the developer console with username and password 
+In order to use the APIs sign into the developer console with username and password this will generate the access token and return it as a response 
 
 ###  2) Exchange the user token for a JWT token 
 
