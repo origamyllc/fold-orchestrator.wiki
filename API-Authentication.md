@@ -8,4 +8,4 @@ In order to use the APIs sign into the developer console with username and passw
 
 ###  2) Exchange the user token for a JWT token 
 
-###  3) Make all subsequent requests with the JWT Token 
+###  3) Verify the JWT Token 
