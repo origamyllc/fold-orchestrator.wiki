@@ -2,7 +2,7 @@
 Before your application can access private data using a Fold API, it must obtain a token that grants access to that API.
 In order to grant access to an API to a user the following steps need to be taken 
 
-1) **Get access token by username and password **
+1) Get access token by username and password 
 
 2) Exchange the user token for a JWT token 
 
