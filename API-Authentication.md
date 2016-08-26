@@ -8,4 +8,6 @@ In order to use the APIs sign into the developer console with username and passw
 
 ###  2) Exchange the user token for a JWT token 
 
+once you have the access token you exchange the access token for the JWT token by setting it in the Header and calling get JWT token 
+
 ###  3) Verify the JWT Token 
