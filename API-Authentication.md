@@ -11,3 +11,5 @@ In order to use the APIs sign into the developer console with username and passw
 once you have the access token you exchange the access token for the JWT token by setting it in the request header and calling get JWT token the JWT token will be added as a  response header 
 
 ###  3) Verify the JWT Token 
+
+Next you verify the JWT Token if the verification is sucessfull then permissions will be added to the JWT and a new JWT is created ans sentback as x-authorization-header 
