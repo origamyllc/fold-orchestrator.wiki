@@ -1,1 +1,3 @@
-API Authentication 
+# API Authentication 
+
+Before your application can access private data using a Fold API, it must obtain a token that grants access to that API
