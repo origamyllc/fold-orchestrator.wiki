@@ -49,7 +49,7 @@ with  the JWT token set as the header in the request make a request to verify JW
 
 ###  4) Make request 
 
-Each subsequent request should now have the x-authorization-header set in the request headers  
+Each subsequent request should now have the x-authorization-header and x-transaction-id set in the request headers  
 
 # Registering/Adding new users
 
