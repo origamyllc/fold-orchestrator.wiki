@@ -15,9 +15,9 @@ once you have the access token you exchange the access token for the JWT token b
 
 Next you verify the JWT Token if the verification is success full then permissions will be added to the JWT and a new JWT is created and sent back as x-authorization-header 
 
-###  4) Make request 
+###  4) Make request for API key 
 
-Each subsequent request should now have the x-authorization-header set in the request headers  
+Each subsequent request should now have the x-authorization-header set in the request headers together with the api key  
 
 # Login in a user 
 
