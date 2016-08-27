@@ -18,3 +18,5 @@ Next you verify the JWT Token if the verification is sucessfull then permissions
 ###  4) Make request 
 
 Each subsequent request should now have the x-authorization-header set in the request headers  
+
+# Login in 
