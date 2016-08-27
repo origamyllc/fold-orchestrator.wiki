@@ -38,3 +38,23 @@ with  the JWT token set as the header in the request make a request to verify JW
 ###  4) Make request 
 
 Each subsequent request should now have the x-authorization-header set in the request headers  
+
+# Registering users
+
+as previously stated the above steps presume that an access token already exists for the user if an access token does not exists the user will have to register and wait for permission to access 
+
+### 1) request to be given permission to api console
+
+the user will request to be given access to api console 
+
+### 2) create an alert for the master administrator
+
+the request for access is then queued for approval 
+
+### 3) the master admin signs in and sees the requests queued up 
+
+### 4) the master admin approves adding of user 
+
+at this stage a new access token is created for the user and a role is assigned to them 
+
+
