@@ -21,9 +21,7 @@ Each subsequent request should now have the x-authorization-header set in the re
 
 # Login in 
 
-for login to work the application assumes that the user has login at least once before and that an access token already exists for the given user 
-
-in order to login the following steps need to be taken 
+for login to work the application assumes that the user has login at least once before and that an access token already exists for the given user in order to login the following steps need to be taken 
 
 ### 1) get the access token using the username and password
 
