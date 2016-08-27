@@ -19,7 +19,7 @@ Next you verify the JWT Token if the verification is success full then permissio
 
 Each subsequent request should now have the x-authorization-header set in the request headers  
 
-# Login in 
+# Login in a user 
 
 for login to work the application assumes that the user has login at least once before and that an access token already exists for the given user in order to login the following steps need to be taken 
 
