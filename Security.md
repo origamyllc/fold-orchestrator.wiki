@@ -13,7 +13,7 @@ once you have the access token you exchange the access token for the JWT token b
 
 ###  3) Verify the JWT Token 
 
-Next you verify the JWT Token if the verification is successfull then permissions will be added to the JWT and a new JWT is created and sent back as x-authorization-header 
+Next you verify the JWT Token if the verification is success full then permissions will be added to the JWT and a new JWT is created and sent back as x-authorization-header 
 
 ###  4) Make request 
 
@@ -25,4 +25,16 @@ for login to work the application assumes that the user has login at least once 
 
 ### 1) get the access token using the username and password
 
-you need to post the username and password to the API endpoint which will then return the access token in response
+ post the username and password to the API endpoint with the access token set as request authorization header 
+
+### 2) next get the JWT token using the access token 
+
+ If the JWT token exists then  the JWT token  will be set as authorization header in the response headers
+
+### 3) next get the x-authorized-header 
+
+with  the JWT token set as the header in the request make a request to verify JWT token if the verification is successfull 
+
+###  4) Make request 
+
+Each subsequent request should now have the x-authorization-header set in the request headers  
