@@ -23,11 +23,11 @@ Each subsequent request should now have the x-authorization-header set in the re
 
 the request for access is then queued for approval
 
-# 6) the master admin signs in and sees the requests queued up
+### 6) the master admin signs in and sees the requests queued up
 
 once the master admin sign in the queued up requests should show up on his dashboard
 
-# 7) the master admin approves creation of API key 
+### 7) the master admin approves creation of API key 
 
 at this stage a new API key  is created for the user for that API and API restrictions are added by master admin 
 
