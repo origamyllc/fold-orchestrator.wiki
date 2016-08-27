@@ -61,7 +61,7 @@ at this stage a new access token is created for the user and a role is assigned 
 
 # Attaching user to organizations 
 
-# changing user permissions
+# Changing user permissions
 
 # Changing passwords
 
