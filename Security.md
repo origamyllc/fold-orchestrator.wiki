@@ -53,6 +53,8 @@ the request for access is then queued for approval
 
 ### 3) the master admin signs in and sees the requests queued up 
 
+once the master admin sign in the queued up requests should show up on his dashboard
+
 ### 4) the master admin approves adding of user 
 
 at this stage a new access token is created for the user and a role is assigned to them 
