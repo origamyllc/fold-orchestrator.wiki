@@ -73,6 +73,8 @@ at this stage a new access token is created for the user and a role is assigned 
 
 # Changing user permissions
 
+# Updating user information 
+
 # Changing passwords
 
 # Refreshing tokens 
