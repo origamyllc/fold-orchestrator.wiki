@@ -39,7 +39,7 @@ with  the JWT token set as the header in the request make a request to verify JW
 
 Each subsequent request should now have the x-authorization-header set in the request headers  
 
-# Registering users
+# Registering/Adding new users
 
 as previously stated the above steps presume that an access token already exists for the user if an access token does not exists the user will have to register and wait for permission to access 
 
