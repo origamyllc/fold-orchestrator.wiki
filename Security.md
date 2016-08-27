@@ -59,4 +59,15 @@ once the master admin sign in the queued up requests should show up on his dashb
 
 at this stage a new access token is created for the user and a role is assigned to them 
 
+# Attaching user to organizations and sub organizations 
+
+# changing user permissions
+
+# Changing passwords
+
+# Refreshing tokens 
+
+# Deleting users
+
+
 
