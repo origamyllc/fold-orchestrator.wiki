@@ -1,9 +1,5 @@
 
-# Login in a user 
-
-<button type="button" class="btn btn-primary">Primary <span class="badge">7</span></button>
-Try it Yourself »
-
+# Login in a user :+1:
 
 for login to work the application assumes that the user has login at least once before and that an access token already exists for the given user in order to login the following steps need to be taken 
 
