@@ -35,15 +35,15 @@ at this stage a new API key  is created for the user for that API and API restri
 
 for login to work the application assumes that the user has login at least once before and that an access token already exists for the given user in order to login the following steps need to be taken 
 
-### 1) get the access token using the username and password
+### 1) Get the access token using the username and password
 
  post the username and password to the API endpoint with the access token set as request authorization header 
 
-### 2) next get the JWT token using the access token 
+### 2) Get the JWT token using the access token 
 
  If the JWT token exists then  the JWT token  will be set as authorization header in the response headers
 
-### 3) next get the x-authorized-header 
+### 3) Get the x-authorized-header 
 
 with  the JWT token set as the header in the request make a request to verify JWT token if the verification is successfull 
 
