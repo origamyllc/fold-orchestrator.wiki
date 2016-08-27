@@ -1,7 +1,8 @@
 
 # Login in a user :white_check_mark:
 
-![](https://drive.google.com/file/d/0B4K4VNJgUsRgODRBa3N0dXM4LXM/view)
+![](https://drive.google.com/file/d/0B4K4VNJgUsRgODRBa3N0dXM4LXM/view?usp=sharing)
+
 for login to work the application assumes that the user has login at least once before and that an access token already exists for the given user in order to login the following steps need to be taken 
 
 ### 1) Get the access token using the username and password
