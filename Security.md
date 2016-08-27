@@ -19,17 +19,17 @@ Next you verify the JWT Token if the verification is success full then permissio
 
 Each subsequent request should now have the x-authorization-header set in the request headers together with the api key  
 
-2) create an alert for the master administrator
+### 5) create an alert for the master administrator
 
 the request for access is then queued for approval
 
-3) the master admin signs in and sees the requests queued up
+# 6) the master admin signs in and sees the requests queued up
 
 once the master admin sign in the queued up requests should show up on his dashboard
 
-4) the master admin approves creation of API key 
+# 7) the master admin approves creation of API key 
 
-at this stage a new API key  is created for the user for that API and API restrictions are added 
+at this stage a new API key  is created for the user for that API and API restrictions are added by master admin 
 
 # Login in a user 
 
