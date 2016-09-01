@@ -1,5 +1,5 @@
 Welcome to the fold-orchestrator wiki!
-
+![](https://docs.strongloop.com/download/attachments/9634255/loopback-oauth2.png?version=1&modificationDate=1456428574000&api=v2)
 # Features 
 
 ## HTTPS: 
