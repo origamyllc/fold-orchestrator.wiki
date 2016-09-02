@@ -11,3 +11,5 @@ forward the requests to the server that hosts the api endpoint
 ## Rate limiting:
  control how many requests can be made within a given time period for identified api consumers.
 ## Error Retries and Exponential Backoff
+
+## Secure certificates and certificate management 
