@@ -1,6 +1,6 @@
+This informational guide is geared towards application developers, and provides an overview of OAuth 2 roles, authorization grant types, use cases, and flows.
 
 # Login in a user :white_check_mark:
-[ux](https://drive.google.com/file/d/0B4K4VNJgUsRgODRBa3N0dXM4LXM/view?usp=sharing)
 
 for login to work the application assumes that the user has login at least once before and that an access token already exists for the given user in order to login the following steps need to be taken 
 
