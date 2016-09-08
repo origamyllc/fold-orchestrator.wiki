@@ -11,5 +11,6 @@ forward the requests to the server that hosts the api endpoint
 ## Rate limiting:
  control how many requests can be made within a given time period for identified api consumers.
 ## Error Retries and Exponential Backoff
+Numerous components on a network, such as DNS servers, switches, load balancers, and others can generate errors anywhere in the life of a given request. The usual technique for dealing with these error responses in a networked environment is to implement retries in the client application. This technique increases the reliability of the application and reduces operational costs for the developer.
 
 ## Secure certificates and certificate management 
