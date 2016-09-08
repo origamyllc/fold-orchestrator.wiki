@@ -1,5 +1,13 @@
 This informational guide is geared towards application developers, and provides an overview of OAuth 2 roles, authorization grant types, use cases, and flows.
 
+# OAuth Roles
+OAuth defines four roles:
+
+Resource Owner
+Client
+Resource Server
+Authorization Server
+
 # Login in a user :white_check_mark:
 
 for login to work the application assumes that the user has login at least once before and that an access token already exists for the given user in order to login the following steps need to be taken 
