@@ -14,7 +14,7 @@ Rate limiting consists of putting a limit on how many requests can be accepted w
 With the regular rate limiting policy, a limit is imposed globally over all of the requests that reach your API. With the SLA based rate limiting policy, the requests from each application that accesses your API are managed separately.
 
 ##Throttling
-Throttling works a lot like rate limiting, except that requests that exceeed the limits aren’t rejected, they are delayed and put in a queue. They can then be processed in the following period, or eventually rejected if they get left out repeatedly for an established number of times. There are two policies in the Anypoint Platform that allow you to do this: Throttling and Throttling - SLA Based.
+Throttling works a lot like rate limiting, except that requests that exceeed the limits aren’t rejected, they are delayed and put in a queue. They can then be processed in the following period, or eventually rejected if they get left out repeatedly for an established number of times. 
 
 With the regular throttling policy, a limit is imposed globally over all of the requests that reach your API. With the SLA based throttling policy, the requests from each application that accesses your API are managed separately.
 
