@@ -9,7 +9,7 @@ Authenticate client applications and authorize them to access protected endpoint
 ## Reverse proxy: 
 forward the requests to the server that hosts the api endpoint
 ## Rate limiting:
-Rate limiting consists of putting a limit on how many requests can be accepted within a defined period of time. Any messages beyond the maximum amount within the time period are rejected. There are two policies in the Anypoint Platform that allow you to do this: Rate Limiting and Rate Limiting - SLA Based.
+Rate limiting consists of putting a limit on how many requests can be accepted within a defined period of time. Any messages beyond the maximum amount within the time period are rejected. 
 
 With the regular rate limiting policy, a limit is imposed globally over all of the requests that reach your API. With the SLA based rate limiting policy, the requests from each application that accesses your API are managed separately.
 
