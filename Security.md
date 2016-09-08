@@ -3,10 +3,10 @@ This informational guide is geared towards application developers, and provides 
 # OAuth Roles
 OAuth defines four roles:
 
-Resource Owner
-Client
-Resource Server
-Authorization Server
+* Resource Owner
+* Client
+* Resource Server
+* Authorization Server
 
 # Login in a user :white_check_mark:
 
