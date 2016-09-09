@@ -16,35 +16,35 @@ Thus, Koa can be viewed as an abstraction of node.js's http modules, where as Ex
 
 ### Generator-based control flow
 
-Thanks to co.
+* Thanks to co.
 
-No callback hell.
+* No callback hell.
 
 ### Better error handling through try/catch.
 
-No need for domains.
+* No need for domains.
 
 ### Koa is barebones
 
-Unlike both Connect and Express, Koa does not include any middleware.
+* Unlike both Connect and Express, Koa does not include any middleware.
 
-Unlike Express, routing is not provided.
+* Unlike Express, routing is not provided.
 
-Unlike Express, many convenience utilities are not provided. For example, sending files.
+* Unlike Express, many convenience utilities are not provided. For example, sending files.
 
 ### Koa is more modular.
 
-Koa relies less on middleware
+* Koa relies less on middleware
 
-For example, instead of a "body parsing" middleware, you would instead use a body parsing function.
+* For example, instead of a "body parsing" middleware, you would instead use a body parsing function.
 
 ### Koa abstracts node's request/response
 
-Less hackery.
+* Less hackery.
 
-Better user experience.
+* Better user experience.
 
-Proper stream handling.
+* Proper stream handling.
 
 ## The Good
 Koa has a small footprint, it is more expressive and it makes writing middleware a lot easier than the other frameworks. Koa is basically a barebone framework where the developer can pick (or write) the middleware they want to use rather than compromising to the middleware that comes with Express or Hapi. It's the only framework embracing ES6, for instance its using ES6 generators.
